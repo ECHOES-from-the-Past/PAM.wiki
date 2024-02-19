@@ -14,7 +14,7 @@ console.log(env) // `development` or `production`
 // proceed with an if statement
 ```
 
-# `npm` scripts:
+# `npm` scripts
 - `npm run dev` - Start development server
 - `npm run build` - Build for production, including documentation and database (MEI files)
 - `npm run preview` - Serve the production build with root path `/mei-analyser/`, similar to the GitHub Pages path

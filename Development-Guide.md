@@ -27,3 +27,32 @@ console.log(env) // `development` or `production`
 - [Vite](https://vitejs.dev/) for development and build - MIT License
 - [Verovio](https://www.verovio.org/) for MEI rendering - LGPL 3.0 License
   - Note that **`Verovio`** is injected directly to the webpage instead of being imported to the script. This is because the [Verovio package on `npm`](https://www.npmjs.com/package/verovio) is a stable version, with limitation to rendering MEI chants; hence, we use the _development_ version.
+
+# Code Style
+- Variable naming: camelCase
+- Class naming: PascalCase
+- Method naming: camelCase
+- Constants: UPPERCASE
+- File naming: kebab-case
+- Note: the code style was determined later on in the project; hence, some functions/variable names may not be updated (yet) to follow the style.
+
+# Terminologies in the MEI analyser
+
+- **MEI file**: usually the name of the file, passing as a URL object
+```js
+// from utility/utils.js
+const objectURL = URL.createObjectURL(uploaded_file);
+const newContent = await load_MEI_file(objectURL, slot);
+```
+
+- **MEI Content**: the content of the MEI file, parsed via `fetch`
+```js
+// from utility/utils.js
+let mei_content;
+await fetch(file_name)
+.then((response) => response.text())
+.then((mei) => {
+    mei_content = mei;
+})
+return mei_content;
+```

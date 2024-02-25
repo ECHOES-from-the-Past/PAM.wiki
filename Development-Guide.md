@@ -1,11 +1,28 @@
-# Development
-- Clone the repository
+# Local Development
+- Prerequisite knowledge: HTML, JavaScript, git, GitHub
+- Prerequisite packages: `git`, `npm` (or any alternatives such as `pnpm`, `deno`, `bun`) 
+- Clone the repository and change directory to the folder
 ```bash
-# SSH clone
+# SSH clone, assume you have your SSH key set up. Otherwise, use HTTPS clone
 git clone --recurse-submodules git@github.com:ECHOES-from-the-Past/mei-analyser.git
+cd mei-analyser
 ```
 
-# Using Vite
+- Install dependencies
+```bash
+npm i
+```
+
+- Run local development website as follow. By default, the local development website should be available at address **`http://localhost:5173`**
+```bash
+npm run dev
+```
+
+- Edit the source code using any text/code editor of choice. Once the file is saved and assume the localhost development website is still up, the page will automatically be reloaded with the changes (thanks to Vite).
+
+- Add, commit, and push the changes on to your branch. Contribution guide will be written soon.
+
+# `Vite`-specific notes
 - To detect `development` or `production` environment, use `import.meta.env.MODE` from Vite (see [Vite documentation](https://vitejs.dev/guide/env-and-mode#modes)). This is important due to the root file path to the MEI files (called "database") is different in development and production environment.
 ```js
 const env = import.meta.env.MODE
@@ -23,7 +40,7 @@ console.log(env) // `development` or `production`
 - `npm run updateDatabaseList`: update the list of MEI files in the `./src/search/database.json`. This is only necessary when the submodule `GABCtoMEI` is resynced.
 - `npm test` - Run the algorithm test file(s) 
 
-# Dependencies
+# Package dependencies
 - [Vite](https://vitejs.dev/) for development and build - MIT License
 - [Verovio](https://www.verovio.org/) for MEI rendering - LGPL 3.0 License
   - Note that **`Verovio`** is injected directly to the webpage instead of being imported to the script. This is because the [Verovio package on `npm`](https://www.npmjs.com/package/verovio) is a stable version, with limitation to rendering MEI chants; hence, we use the _development_ version.
@@ -37,22 +54,5 @@ console.log(env) // `development` or `production`
 - Note: the code style was determined later on in the project; hence, some functions/variable names may not be updated (yet) to follow the style.
 
 # Terminologies in the MEI analyser
-
-- **MEI file**: usually the name of the file, passing as a URL object
-```js
-// from utility/utils.js
-const objectURL = URL.createObjectURL(uploaded_file);
-const newContent = await load_MEI_file(objectURL, slot);
-```
-
-- **MEI Content**: the content of the MEI file, parsed via `fetch`
-```js
-// from utility/utils.js
-let mei_content;
-await fetch(file_name)
-.then((response) => response.text())
-.then((mei) => {
-    mei_content = mei;
-})
-return mei_content;
-```
+- **MEI file path**: usually the location and the name of the file, ends with `.mei` extension.
+- **MEI Content**: the content of the MEI file, parsed DOMParser in text/xml mode.

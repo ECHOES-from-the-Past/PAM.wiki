@@ -19,7 +19,25 @@ npm run dev
 
 - Edit the source code using any text/code editor of choice. Once the file is saved and assume the localhost development website is still up, the page will automatically be reloaded with the changes (thanks to Vite).
 
-- Add, commit, and push the changes on to your branch. Contribution guide will be written soon.
+- To properly contribute to the project, see *Contributing to the project* below.
+
+# Contributing to the project
+- To contribute to the project, please either:
+  - Create a branch from the `main` branch of the project. The branch name should tell the feature that you're implementing.
+  ```bash
+  git checkout -b <feature-name>
+  ## for example
+  git checkout -b highlight-oricus-neume
+  ```
+  - Fork the project to your personal repository
+- Add changes, commit the changes with detailed messages, and push the changes on to your branch.
+```bash
+git add file.js # or `git add -A` to add all changes
+git commit -m "Adjusted feature A to do something"
+git push
+```
+- Make sure to test the feature thoroughly. If a bug occurs that is not because of your implementation, submit an issue and details on how to recreate the bug!
+- Once changes are complete, create a **Pull Request** and set [notkaramel](https://github.com/notkaramel) as the reviewer.
 
 # `Vite`-specific notes
 - To detect `development` or `production` environment, use `import.meta.env.MODE` from Vite (see [Vite documentation](https://vitejs.dev/guide/env-and-mode#modes)). This is important due to the root file path to the MEI files (called "database") is different in development and production environment.

@@ -3,8 +3,9 @@
 - Prerequisite packages: `git`, `npm` (or any alternatives such as `pnpm`, `deno`, `bun`) 
 - Clone the repository and change directory to the folder
 ```bash
+
 # SSH clone, assume you have your SSH key set up. Otherwise, use HTTPS clone
-git clone --recurse-submodules git@github.com:ECHOES-from-the-Past/mei-analyser.git
+git clone --recurse-submodules https://github.com/ECHOES-from-the-Past/mei-analyser.git
 cd mei-analyser
 ```
 

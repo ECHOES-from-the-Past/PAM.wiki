@@ -1,8 +1,7 @@
 # Aquitanian Music Script
-# Description
+## Description
 We want to recognize the mode of the chant if there is any semitonal information available in the notation. We can detect this by looking at the **_finalis_** and the placement of the _**rhomboidal punctum**_.
 
-# Modes (Aquitanian notation)
 > Referecing the ECHOES - Project Report 2023
 ## 1st mode
 - The last note(D) is placed two steps below the line (the note on the line is F).

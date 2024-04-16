@@ -68,6 +68,48 @@ it might be good (for the future interface) to provide the mode information acco
 So that the user can judge if there are scribal errors (and the mode is different because of them) or if there is something else going on. I will show you the example at our weekly meeting and then edit this comment accordingly.
 
 # Square Music Script
+
+## 1st mode
+- The last note is D
+- The pitch range is D-D
+- The most repeated pitch should be A
+
+## 2nd mode
+- The last note is D
+- The pitch range is A-A
+- The most repeated pitch should be F
+
+## 3rd mode
+- The last note is E
+- The pitch range is E-E
+- The most repeated pitch should be C (or, occasionally, B)
+
+## 4th mode
+- The last note is E
+- The pitch range is B-B
+- The most repeated pitch should be A
+
+## 5th mode:
+- The last note is F
+- The pitch range is F-F
+- The most repeated pitch should be C
+
+## 6th mode:
+- The last note is F
+- The pitch range is C-C
+- The most repeated pitch should be A
+
+## 7th mode:
+- The last note is G
+- The pitch range is G-G
+- The most repeated pitch should be D
+
+## 8th mode:
+- The last note is G
+- The pitch range is D-D
+- The most repeated pitch should be C
+
+## New instructions
 New instructions to be able to provide a mode with an associated probability by taking into consideration: 
 1. finalis
 2. repercussio

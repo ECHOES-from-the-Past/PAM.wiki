@@ -1,3 +1,7 @@
+# Layout
+## Navigation bar
+## Main layout
+
 # Colour scheme
 - For a clear and consistent visualisation, the following colour scheme is used:
 
@@ -9,4 +13,3 @@
 | Gap side notes | Light pink | #FFFF00 | hsl(60, 100%, 50%) |
 | Gap filler notes | Rose | #FFFFE0 | hsl(60, 100%, 90%) |
 > This colour table is subject to change as the project progresses.
-

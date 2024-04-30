@@ -17,4 +17,8 @@
 ---
 
 ## For developers
-- See [Developer Guide](./Development-Guide).
+- General guide to developing the application, abstractions, and terminologies: [Developer Guide](./Developer-Guide.md).
+- Everything about interface design: [Developer: Interface Design](./Developer:-Interface-Design.md).
+- Feature-specific guides:
+    - [Corpus Search](./Developer:-Corpus-Search.md)
+    - [Cross Comparison Analysis](./Developer:-Cross-Comparison-Analysis.md)

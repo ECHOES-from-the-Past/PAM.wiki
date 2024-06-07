@@ -1,15 +1,18 @@
 # Layout
+The main layout of the web application is as followed:
+
+![Main Layout Drawing](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a949c0b4-d706-42ca-bc1a-c7d2177f44cf)
+
 ## Navigation bar
-## Main layout
 
-# Colour scheme
-- For a clear and consistent visualisation, the following colour scheme is used:
+## Search Panel
+- The search panel is a `div` element with an identifier `#search-panel` and a CSS class `.panel`
+- The layout of the search panel is divided using grid template. This was intentionally designed for desktop use, mobile interface design will differ in the future.
 
-| Highlight Type | Colour | Fill | Stroke |
-| --- | --- | --- | --- |
-| Display | Black | hsl(0, 0%, 0%) | hsl(0, 0%, 0%) |
-| Contour Pattern | Purple (default) | rgba(149, 48, 217, 0.6) | rgba(149, 48, 217, 1) |
-| Mismatch | Blue | #FFD700 | hsl(50, 100%, 50%) |
-| Gap side notes | Light pink | #FFFF00 | hsl(60, 100%, 50%) |
-| Gap filler notes | Rose | #FFFFE0 | hsl(60, 100%, 90%) |
-> This colour table is subject to change as the project progresses.
+![Grid Layout Drawing](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/401c4d9f-093e-447c-8f17-d3ea96a20def)
+
+- Search elements of the panel are named and displayed as follow. Note that `.section` is a CSS class that creates a bounding box with rounded corners and shadow, with extra padding to separate a `div` from another.
+![Search Elements Drawing](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/56d4f125-9e8e-4fe4-a39d-d8aeda5c7211)
+
+## Colour scheme
+- Each search feature has a colour and/or decoration to make the result display stands out.

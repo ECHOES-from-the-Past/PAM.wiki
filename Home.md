@@ -19,10 +19,14 @@
 ![Search Button image](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/0c00fad4-3f2a-47d1-aeec-ecea0e264c94)
 
 
-- A table of result will appear on the right of the screen:
-\<photo\>
-
+- A table of result will appear **on the right of the screen** for the example search query above:
     - Note that **ornamental neume highlighting** will always show on the result table. When an option is selected, the table will show all available chants with the selected neumes.
+
+![Search Result table](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/85c8fc99-35fb-44df-be64-fde7fe30bf8a)
+
+- Example with different modes, ornamental neumes, and **melodic pattern** selected:
+![Search Result table 2](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/c4ae9dd1-e187-4710-a7ac-9d50b8dc0c4a)
+
 
 # Cross-comparison
 > Currently disabled and being developed

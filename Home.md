@@ -16,7 +16,8 @@
 | ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) | Melodic Pattern - see more detail by clicking on the ⓘ icon. |
 
 - To perform a search, click on the `Search` button below the melodic pattern section.
-![Search Button image](SearchButton.png)
+![Search Button image](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/0c00fad4-3f2a-47d1-aeec-ecea0e264c94)
+
 
 # Cross-comparison
 > Currently disabled and being developed

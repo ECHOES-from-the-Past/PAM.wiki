@@ -13,11 +13,16 @@
 | ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356) | Mode: User can filter chants by its mode, detected by the system. **Mode undetected** chants can also be displayed when `Undetected` is selected |
 | ![Ornamental Neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508) | Filter out chants and highlight syllables with Liquescent, Quilisma, and/or Oriscus neumes |
 | ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552) | Highlight melisma - syllable with `xx` neumes - of the chant |
-| ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) | Melodic Pattern - see more detail by clicking on the ⓘ icon. |
+| ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) | Melodic Pattern Search - see more detail by clicking on the ⓘ icon. |
 
 - To perform a search, click on the `Search` button below the melodic pattern section.
 ![Search Button image](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/0c00fad4-3f2a-47d1-aeec-ecea0e264c94)
 
+
+- A table of result will appear on the right of the screen:
+\<photo\>
+
+    - Note that **ornamental neume highlighting** will always show on the result table. When an option is selected, the table will show all available chants with the selected neumes.
 
 # Cross-comparison
 > Currently disabled and being developed

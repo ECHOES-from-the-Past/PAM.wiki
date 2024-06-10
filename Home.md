@@ -1,38 +1,33 @@
 # Introduction
 `mei-analyser` is a search and cross-comparison tool for MEI-encoded music chants from the Portuguese Early Music (PEM) database. It is a part of the [ECHOES project](https://echoes.fcsh.unl.pt).
 
-# Quick guide
+# Quick guide: Corpus Search
 - From the website, users can see and access the search panel on the left side of the screen.
 ![Search Panel Overall](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/66bef162-09fe-4c66-bc56-7dccff8c504e)
 
-- The search panel allows several search options for musicologists to filter chants by their properties. Those properties are:
+- The search panel allows several search options for musicologists to filter chants by their properties. The table below shows the available options:
 
-| Feature | <div style="width:300px">Panel</div> |
-| ------- | ------------------------------------ | 
-| Music script: a chant can be in either **Aquitanian**, or **Square** notation | ![Music Script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a) |
-| User can filter chants by its mode (from `Mode 1` to `Mode 8`). Chant with **undetected mode** can also be display if the option `Undetected` is selected | ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356) |
-| Ornamental Neumes | ![Ornamental Neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508) |
-|  Melisma highlighting | ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552) |
-| Melodic Pattern | ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) |
+| Feature | Panel |
+| ------- | ----- | 
+| ![Music Script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a) | Music script: a chant can be in either **Aquitanian**, or **Square** notation |
+| ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356) | Mode: User can filter chants by its mode, detected by the system. **Mode undetected** chants can also be displayed when `Undetected` is selected |
+| ![Ornamental Neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508) | Filter out chants and highlight syllables with Liquescent, Quilisma, and/or Oriscus neumes |
+| ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552) | Highlight melisma - syllable with `xx` neumes - of the chant |
+| ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) | Melodic Pattern - see more detail by clicking on the ⓘ icon. |
 
+- To perform a search, click on the `Search` button below the melodic pattern section.
+![Search Button image](SearchButton.png)
 
-## Corpus Search
-- The Graphical User Interface (GUI) allows user to search and filter chants by their features, including:
-    - Music script (notation type)
-    - Mode
-    - Containing ornamental figures (liquescence, quilisma, oriscus, etc.)
-    - Containing specific melodic patterns
-- It also provides the ability to view the chant's scanned picture in the PEM database, or as a MEI-encoded music score.
-
-### Cross-comparison
-> Under development
+# Cross-comparison
+> Currently disabled and being developed
 - The GUI allows user to compare two chants side-by-side, highlighting the differences in their melodic patterns.
 
----
-
-## For developers
+# For developers
 - General guide to developing the application, abstractions, and terminologies: [Developer Guide](./Developer-Guide.md).
-- Everything about interface design: [Developer: Interface Design](./Developer:-Interface-Design.md).
-- Feature-specific guides:
+
+- Feature guides:
     - [Corpus Search](./Developer:-Corpus-Search.md)
     - [Cross Comparison Analysis](./Developer:-Cross-Comparison-Analysis.md)
+
+- Guide on project strcture and architecture (CSR, SSR, CI/CD builds): [Developer: Architecture](./Developer:-Architecture.md).
+- Everything about interface design: [Developer: Interface Design](./Developer:-Interface-Design.md).

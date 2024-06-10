@@ -7,11 +7,11 @@
 
 - The search panel allows several search options for musicologists to filter chants by their properties. The table below shows the available options:
 
-| Feature | Panel |
+| Panel Section | Feature |
 | ------- | ----- | 
-| ![Music Script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a) | Music script: a chant can be in either **Aquitanian**, or **Square** notation |
-| ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356) | Mode: User can filter chants by its mode, detected by the system. **Mode undetected** chants can also be displayed when `Undetected` is selected |
-| ![Ornamental Neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508) | Filter out chants and highlight syllables with Liquescent, Quilisma, and/or Oriscus neumes |
+| ![Music Script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a) | Filter chants by its music script, being **Aquitanian** and/or **Square** |
+| ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356) | Filter chants by their detected mode. **Mode undetected** chants can also be displayed when `Undetected` is selected |
+| ![Ornamental Neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508) | Filter chants and highlight syllables with Liquescent, Quilisma, and/or Oriscus neumes |
 | ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552) | Highlight melisma - syllable with `xx` neumes - of the chant |
 | ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) | Melodic Pattern Search - see more detail by clicking on the ⓘ icon. |
 

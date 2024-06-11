@@ -7,13 +7,13 @@
 
 - The search panel allows several search options for musicologists to filter chants by their properties. The table below shows the available options:
 
-| Panel Section | Feature |
-| ------- | ----- | 
-| ![Music Script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a) | Filter chants by its music script, being **Aquitanian** and/or **Square** |
-| ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356) | Filter chants by their detected mode. **Mode undetected** chants can also be displayed when `Undetected` is selected |
-| ![Ornamental Neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508) | Filter chants and highlight syllables with Liquescent, Quilisma, and/or Oriscus neumes |
-| ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552) | Highlight melisma - syllable with `xx` neumes - of the chant |
-| ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) | Melodic Pattern Search - see more detail by clicking on the ⓘ icon. |
+  | Panel Section | Feature |
+  | ------- | ----- | 
+  | ![Music Script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a) | Filter chants by its music script, being **Aquitanian** and/or **Square** |
+  | ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356) | Filter chants by their detected mode. **Mode undetected** chants can also be displayed when `Undetected` is selected |
+  | ![Ornamental Neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508) | Filter chants by the presence of the ornamental shapes of liquescent, quilisma, and oriscus. If no option is selected, all chants will be shown. Regardless of the selected checkbox, the syllables that have ornamental neumes are always shown in a different font color and underline: blue for liquscent, green for quilisma, and magenta for oriscus |
+  | ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552) | Highlight melismas: Highlight the syllables with at least `xx` notes, this allows to distinguish more melismatic passages from those more syllabic. The filter to highlight melismas can go from two notes per syllable to twenty notes per syllable |
+  | ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) | Melodic Pattern Search - see more detail by clicking on the ⓘ icon. |
 
 - To perform a search, click on the `Search` button below the melodic pattern section.
 ![Search Button image](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/0c00fad4-3f2a-47d1-aeec-ecea0e264c94)

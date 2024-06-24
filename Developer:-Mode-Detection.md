@@ -1,5 +1,3 @@
-> Mode detection, especially for Square music script chants, is a complicated process; hence, it has its own page :)
-
 # Aquitanian Music Script
 ## Description
 We want to recognize the mode of the chant if there is any semitonal information available in the notation. We can detect this by looking at the **_finalis_** and the placement of the _**rhomboidal punctum**_.

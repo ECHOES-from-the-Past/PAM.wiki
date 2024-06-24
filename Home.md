@@ -60,23 +60,25 @@ For the example search query above:
 
 - Note that **ornamental shape marking** will always show on the result table. When an option is selected, the table will show all available chants with the selected ornamental shapes.
 
-![Search Result table](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/85c8fc99-35fb-44df-be64-fde7fe30bf8a)
+  ![Search Result table](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/85c8fc99-35fb-44df-be64-fde7fe30bf8a)
 
 - Example with different modes, ornamental neumes, and **melodic pattern** selected:
 
-![Search Result table 2](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/c4ae9dd1-e187-4710-a7ac-9d50b8dc0c4a)
+  ![Search Result table 2](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/c4ae9dd1-e187-4710-a7ac-9d50b8dc0c4a)
 
 - When viewing the result table, user can choose to:
-  - 1. **`Display Chant xx_xx`**: show the chant in full detail, along with the digitalized version of the chant (via GABC, then MEI and Verovio).
-  - 2. **`View image on PEM`**: See the full image of the chant on the webpage of the [Portuguese Early Music Database](https://pemdatabase.eu)
+  - 1. **`Display Chant xx_xx`**: Show the chant's metadata and encoding (which is rendered through [Verovio](https://www.verovio.org/index.xhtml), the rendering engine developed by Laurent Pugin for [MEI](https://music-encoding.org)).
+  - 2. **`View image on PEM`**: See the full image of the chant on the webpage of the [Portuguese Early Music (PEM) Database](https://pemdatabase.eu)
 
-![Options](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/cd0a3db1-c87d-423e-a5d0-9f5e40c1cca3)
+  ![Options](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/cd0a3db1-c87d-423e-a5d0-9f5e40c1cca3)
 
 - Example of a chant in full detail:
-![Chant Display](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/33f5f842-8bbf-4a83-b45b-a565165dd722)
+
+  ![Chant Display](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/33f5f842-8bbf-4a83-b45b-a565165dd722)
 
 
 # For developers
+
 - General guide to developing the application, abstractions, and terminologies: [Developer Guide](./Developer-Guide.md).
 
 - Feature guides:

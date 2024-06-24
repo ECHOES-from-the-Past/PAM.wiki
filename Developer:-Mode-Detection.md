@@ -7,7 +7,7 @@ We want to recognize the mode of the chant if there is any semitonal information
 ## Summary
 | IF | AND | THEN: | comments |
 | -- | -- | -- | -- |
-| **last note** | **rhomboidal puncti (for every nc with tilt="se")** |  |  |
+| **last note** | **rhombuses(for every nc with tilt="se")** |  |  |
 | loc = -2 | loc = -1   OR  loc = +3 | mode = 1 |  
 loc = 0 | loc = +1  OR  loc = -2 | mode = 2 |  
 loc = -2 | loc = -2   OR  loc = +2 | mode = 3 |  

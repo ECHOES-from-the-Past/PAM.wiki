@@ -1,7 +1,7 @@
 # Architecture
-The application is primarily client-side rendering, i.e., without having a backend. It uses [localStorage API](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) to save search options (query, checkboxes, etc.).
+On the client side, the application uses [localStorage API](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) to save search options (query, checkboxes, etc.).
 
-Starting from version 0.4.0, the new architecture is introduced that can be visualized with the graph below. The main stages for the backend/server-side rendering are:
+Starting from version 0.4.0, the new architecture is introduced with a backend process and a JSON file as database. It is visualized in the graph below. The main stages for the backend/server-side rendering are:
 1. Use GitHub API to retrieve a list of files from [GABCtoMEI](https://github.com/ECHOES-from-the-Past/GABCtoMEI) repository
 2. Process XML document into JSON, and to use and to analyse the JSON data to obtain metadata and other characteristics of the chant
 3. Save all of the information as `Chant` object to `database.json` file

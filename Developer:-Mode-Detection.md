@@ -7,7 +7,7 @@ We want to recognize the mode of the chant if there is any semitonal information
 ## Summary
 | IF | AND | THEN: | comments |
 | -- | -- | -- | -- |
-| **last note** | **for every nc with tilt="se"** |  |  |
+| **last note** | **rhomboidal puncti (for every nc with tilt="se")** |  |  |
 | loc = -2 | loc = -1   OR  loc = +3 | mode = 1 |  
 loc = 0 | loc = +1  OR  loc = -2 | mode = 2 |  
 loc = -2 | loc = -2   OR  loc = +2 | mode = 3 |  
@@ -74,19 +74,14 @@ So that the user can judge if there are scribal errors (and the mode is differen
 # Square Music Script
 > See [Issue #10](https://github.com/ECHOES-from-the-Past/mei-analyser/issues/10) for the original discussion & context.
 
-## Mode detection logic flow (New instructions)
-New instructions to be able to provide a mode with an associated probability by taking into consideration: 
+## Heuristic process for predicting the mode and providing a percentage of certainty:
+We check the following features:
 1. finalis
-2. repercussio
-3. ambitus (or range)
+2. ambitus (expected rangę based on the finals)
+3. expected repercussio (expected "most repeated note" based on the finalis)
 
-Each of these three features will contribute to the percentage of certainty of the predicted mode. The finalis gives us two possible modes, providing us with two possible repercussio notes and two possible ranges (as indicated in the following table). We will evaluate these two features, repercussio and range, independently from one another (see steps 2 and 3, respectively) and combine the results at the end (step 4). 
-
-As you will see, the way to evaluate the repercussio will change a bit from what we have done so far (i.e., we won't assume that it is always the most repeated note on a piece). And we will always evaluate the range too, regardless of which note is the most repeated on a piece, since we will treat these two features (range and repercussio) as independent from one another.
-
-The process will be the following:
-
-1. Check the finalis and, based on it, determine the two possible modes:
+#### 1. Finalis:
+The _finalis_ gives us with two possible modes (authentic and plagal), providing us with two possible "expected repercussio" notes and two possible ambitus (as indicated in the following table). We will evaluate these two features, repercussio and range, independently from one another (see steps 2 and 3, respectively) and combine the results at the end. 
 
     | Finalis | Authentic mode | Plagal mode |
     | ------ | ---------------- | ------------ |
@@ -95,104 +90,40 @@ The process will be the following:
     | F    | **5th mode** with ambitus F-F (almost all notes are above the F finalis)  and repercussio C | **6th mode** with ambitus C-C  (notes lie above and below the finalis) and repercussio A |
     | G   | **7th mode** with ambitus G-G (almost all notes are above the G finalis)  and repercussio D  | **8th mode** with ambitus D-D  (notes lie above and below the finalis) and repercussio C |
 
-    This provides a `34%` probability of the mode being correct.
+The _finalis_ won't contribute to the a percentage of certainty. This percentage will only depend on the independent features of _ambitus_ and _repercussio_, each of them will contribute 50% each to the final percentage as indicated by the heuristic below.
 
-2. The other 33% comes from the repercussio. 
-  After Step 1, we have two possible modes (the authentic and plagal modes based on the finalis). Therefore, we have two (in one occasion three) possible repercussio notes. We evaluate the following scenarios for the two expected repercussio notes:
-    1. If one of the two expected repercussio notes is the most repeated note: `33%`
-    2. If one of the two expected repercussio notes is the second most repeated note after the finalis: `25%`
-    3. If one of the two expected repercussio notes is the second most repeated note after a note other than the finalis: `17%`
-    4. If one of the two expected repercussio notes is the third most repeated note: `12%`
-    5. If one of the two expected repercussio notes is the fourth most repeated note: `6%`
-
-    And we store the predicted mode based on this (_mode_from_repercussio_).
-
-3. Finally, we consider the range or ambitus:
-  Like the repercussio, here we have two expectations for the range (based on the authentic and plagal modes figured out in Step 1). Therefore, we will:
-    1. Calculate the percentage of notes in each range (authentic and plagal)
-    2. Favor the mode with the highest percentage (_mode_from_ambitus_)
-
-4. Final step, where we combine the information about the previous two features, repercussio and ambitus, to determine which mode we choose (authentic or plagal):
-    - If the mode suggested by the range matches the mode suggested by the repercussio, we add `33%` to our percentage of certainty and provide the result of the mode
-    - If the mode suggested by the range does not match the mode suggested by the repercussio (so one indicates the authentic mode and the other the plagal mode, or vice-versa), we add `17%` to our percentage of certainty ~~and provide both the authentic and plagal modes as results~~
-    - If the mode suggested by the range is any other mode, we add `0%` to the percentage of certainty
-
-5. Provide the mode gathered by the analysis along with the percentage of certainty. The one gathered by the analysis...
-
-## Update on the heuristic process for predicting the mode and providing a percentage of certainty:
-
-The _finalis_ won't contribute at any part of the final percentage, while the _ambitus_ and the _repercussio_ will contribute 50% each to the final percentage as indicated by the heuristic below:
-
-#### Finalis:
-The _finalis_ will just allow us to select the two modes (authentic and plagal) whose ambitus and repercussion will be analyzed. It won't provide a percentage by itself.
-
-#### Ambitus:
+#### 2. Ambitus:
 Calculate the percentage of the notes in the _ambitus_ for both authentic and plagal versions of the mode. Then divide by two.
-- **Authentic:** `Percentage in authentic range / 2` (Max. 50%)
-- **Plagal:** `Percentage in plagal range / 2` (Max. 50%)
+- **Authentic:** `Percentage in authentic range` (Max. 100%)
+- **Plagal:** `Percentage in plagal range` (Max. 100%)
 
-#### Repercussio:
-Calculate the percentage for the _repercussio_ by using the same heuristic as we did before (with the cases _i_ to _v_ that you have implemented, but with different percentages—the **maximum is 50%** rather than 100%)
+#### 3. Repercussio:
+Calculate the percentage for the _repercussio_ by using this heuristics for the following cases:
 
 - **Authentic**
-  i. If the expected repercussio note is the most repeated note: 50%
-  ii. If the expected repercussio note is the second most repeated note after the finalis:  37.5%
-  iii. If the expected repercussio note is the second most repeated note after a note other than the finalis: 25%
-  iv. If the expected repercussio note is the third most repeated note:  12.5%
-  v. If the expected repercussio note is the fourth most repeated note:  6.25%
+  i. If the expected repercussio note is the most repeated note: 100%
+  ii. If the expected repercussio note is the second most repeated note after the finalis:  75%
+  iii. If the expected repercussio note is the second most repeated note after a note other than the finalis: 50%
+  iv. If the expected repercussio note is the third most repeated note:  25%
+  v. If the expected repercussio note is the fourth most repeated note:  12.5%
 
 - **Plagal**
-  i. If the expected repercussio note is the most repeated note: 50%
-  ii. If the expected repercussio note is the second most repeated note after the finalis:  37.5%
-  iii. If the expected repercussio note is the second most repeated note after a note other than the finalis: 25%
-  iv. If the expected repercussio note is the third most repeated note:  12.5%
-  v. If the expected repercussio note is the fourth most repeated note:  6.25%
+  i. If the expected repercussio note is the most repeated note: 100%
+  ii. If the expected repercussio note is the second most repeated note after the finalis:  75%
+  iii. If the expected repercussio note is the second most repeated note after a note other than the finalis: 50%
+  iv. If the expected repercussio note is the third most repeated note:  25%
+  v. If the expected repercussio note is the fourth most repeated note:  12.5%
 
-----------------------------------------------------------------------------------------------
-
-The final probability of the authentic and plagal modes is the sum of the probability given by the ambitus and the one given by the repercussio (each of them account for 50%):
-
-* Probability of authentic = auth_ambitus + auth_repercussion (max. 100%)
-* Probability of plagal = plag_ambitus + plag_repercussion (max. 100%)
-
-
-The highest **probability** will be shown with that **mode** in the **table**. While the whole set of four percentages will be shown in the “Mode Description” field of the "Chant Information" panel.
-
-## Update on the heuristic process for predicting the mode and providing a percentage of certainty:
-The finalis won't contribute at any part of the final percentage, while the ambitus and the repercussio will contribute 50% each to the final percentage as indicated by the heuristic below:
-
-Finalis:
-The finalis will just allow us to select the two modes (authentic and plagal) whose ambitus and repercussion will be analyzed. It won't provide a percentage by itself.
-
-Ambitus:
-Calculate the percentage of the notes in the ambitus for both authentic and plagal versions of the mode. Then divide by two.
-
-Authentic: Percentage in authentic range (Max. 100%)
-Plagal: Percentage in plagal range (Max. 100%)
-Repercussio:
-Calculate the percentage for the repercussio by using the same heuristic as we did before (with the cases i to v that you have implemented).
-
-Authentic
-i. If the expected repercussio note is the most repeated note: 100%
-ii. If the expected repercussio note is the second most repeated note after the finalis: 75%
-iii. If the expected repercussio note is the second most repeated note after a note other than the finalis: 50%
-iv. If the expected repercussio note is the third most repeated note: 25%
-v. If the expected repercussio note is the fourth most repeated note: 12.5%
-
-Plagal
-i. If the expected repercussio note is the most repeated note: 100%
-ii. If the expected repercussio note is the second most repeated note after the finalis: 75%
-iii. If the expected repercussio note is the second most repeated note after a note other than the finalis: 50%
-iv. If the expected repercussio note is the third most repeated note: 25%
-v. If the expected repercussio note is the fourth most repeated note: 12.5%
+#### Final probability of authentic and plagal
 
 The final probability of the authentic and plagal modes is the average of the probability given by the ambitus and the one given by the repercussio:
 
-Probability of authentic = (auth_ambitus + auth_repercussion) / 2 (max. 100%)
-Probability of plagal = (plag_ambitus + plag_repercussion) / 2 (max. 100%)
-The highest probability will be shown with that mode in the table. While the whole set of four percentages will be shown in the “Mode Description” field of the "Chant Information" panel.
+* `Probability of authentic = (auth_ambitus + auth_repercussion) / 2` (max. 100%)
+* `Probability of plagal = (plag_ambitus + plag_repercussion) / 2` (max. 100%)
 
-## Summary (old instructions)
+The highest **probability** will be shown with that **mode** in the **table**. While the whole set of four percentages will be shown in the “Mode Description” field of the "Chant Information" panel.
+
+## Summary:
 - 1st mode
   - The last note is D
   - The pitch range is D-D

@@ -7,17 +7,23 @@
 
 - The search panel allows several search options for musicologists to filter chants by their properties. The table below shows the available options:
 
-  | Panel Section | Feature |
-  | ------- | ----- | 
-  | ![Music Script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a) | Filter chants by its music script, being **Aquitanian** and/or **Square** |
-  | ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356) | Filter chants by their detected mode. **Mode undetected** chants can also be displayed when `Undetected` is selected |
-  | ![Ornamental Neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508) | Filter chants by the presence of the ornamental shapes of liquescent, quilisma, and oriscus. If no option is selected, all chants will be shown. Regardless of the selected checkbox, the syllables that have ornamental neumes are always shown in a different font color and underline: blue for liquscent, green for quilisma, and magenta for oriscus |
-  | ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552) | Highlight melismas: Highlight the syllables with at least `xx` notes, this allows to distinguish more melismatic passages from those more syllabic. The filter to highlight melismas can go from two notes per syllable to twenty notes per syllable |
-  | ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5) | Melodic Pattern Search - see more detail by clicking on the ⓘ icon. |
+  * Music script filter:
+    Filter chants by its music script, being **Aquitanian** and/or **Square**
+    ![music_script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a)
+  * Mode filter:
+    Filter chants by their detected mode. The heuristics to compute the mode based on the chants notes are explained on their own pages: see the [mode detection for Aquitanian script](./Mode-Detection-for-Aquitanian-Script) and the [mode detection for Square script]((./Mode-Detection-for-Square-Script) pages. **Mode undetected** chants can also be displayed when `Undetected` is selected.
+    ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356)
+  * Ornamental neumes filter and highlight:
+    Filter chants by the presence of the ornamental shapes of liquescent, quilisma, and oriscus. If no option is selected, all chants will be shown. Regardless of the selected checkbox, the syllables that have ornamental neumes are always shown in a different font color and underline: blue for liquescent, green for quilisma, and magenta for oriscus. 
+  * Melisma highlight
+    Highlight melismas: Highlight the syllables with at least `xx` notes, this allows to distinguish more melismatic passages from those more syllabic. The filter to highlight melismas can go from two notes per syllable to twenty notes per syllable
+    ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552)
+  * Melodic patter search:
+    Melodic Pattern Search. You can search by using a pitch-based sequence (e.g., `c e g e`) or a contour-based sequence (e.g., `+3 +3 -3`). See more detail by clicking on the information icon ⓘ.
+    ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5)
 
 - To perform a search, click on the `Search` button below the melodic pattern section.
 ![Search Button image](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/0c00fad4-3f2a-47d1-aeec-ecea0e264c94)
-
 
 - A table of result will appear **on the right of the screen** for the example search query above:
     - Note that **ornamental neume highlighting** will always show on the result table. When an option is selected, the table will show all available chants with the selected neumes.

@@ -23,6 +23,7 @@ Highlight melismas: Highlight the syllables with at least `xx` notes, this allow
 
 The syllables that have ornamental neumes are always shown in a different font color and underline: blue with single solid underline for liquescent, mustard with wavy underline for quilisma, and dark magenta with dashed underline for oriscus. 
 
+![Ornamental neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508)
 
 ### 2. Filters
 
@@ -41,6 +42,8 @@ Filter chants by their detected mode. The heuristics to compute the mode based o
 #### e. Ornamental shapes filter
 
 Filter chants by the presence of the ornamental shapes of liquescent, quilisma, and oriscus when their corresponding checkboxes are selected. For example, if the liquescent checkbox is selected, it will show all chants that contain liquescent (they could also contain the other two ornamental shapes of not, but the chants that are missing liquescent will be filtered out). Also, if the three checkboxes are selected, the results will show the chants that have all three liquescent, quilisma, and oriscus shapes. On the other hand, if no option is selected, all chants will be shown. Regardless of the selected checkbox, the syllables that have ornamental neumes are always shown in a different font color and underline: blue with single solid underline for liquescent, mustard with wavy underline for quilisma, and dark magenta with dashed underline for oriscus.
+
+![Ornamental neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508)
 
 #### f. Melodic patter search
 

@@ -84,11 +84,11 @@ For the example search query above:
 
 # III. For Developers
 
-- General guide to developing the application, abstractions, and terminologies: [Developer Guide](./Developer-Guide.md).
+- General guide to developing the application, abstractions, and terminologies: [Developer Guide](./Developer-Guide).
 
 - Feature guides:
-    - [Corpus Search](./Developer:-Corpus-Search.md)
-    - [Cross Comparison Analysis](./Developer:-Cross-Comparison-Analysis.md)
+    - [Corpus Search](./Developer:-Corpus-Search)
+    - [Cross Comparison Analysis](./Developer:-Cross-Comparison-Analysis)
 
-- Guide on project strcture and architecture (CSR, SSR, CI/CD builds): [Developer: Architecture](./Developer:-Architecture.md).
-- Everything about interface design: [Developer: Interface Design](./Developer:-Interface-Design.md).
+- Guide on project strcture and architecture (CSR, SSR, CI/CD builds): [Developer: Architecture](./Developer:-Architecture).
+- Everything about interface design: [Developer: Interface Design](./Developer:-Interface-Design).

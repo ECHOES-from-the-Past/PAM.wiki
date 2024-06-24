@@ -62,7 +62,7 @@ loc = 0 | loc = -1   OR  loc = +3 | mode = 6 |  
 loc = -2 | loc = 0    OR  loc = +3 | mode = 7 |  
 loc = 0 | loc = +2  OR  loc = -2 | mode = 8 |
 
-# Future work:
+# Future work
 
 It might be good (for the future interface) to provide the mode information accompanied by:
 * **(for aquitanian)** final note's position in staff

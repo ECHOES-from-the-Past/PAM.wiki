@@ -47,7 +47,7 @@ Filter chants by the presence of the ornamental shapes of liquescent, quilisma, 
 
 #### f. Melodic patter search
 
-Melodic Pattern Search. You can search by using a pitch-based sequence (e.g., `c e g e`) or a contour-based sequence (e.g., `+3 +3 -3`). See more detail by clicking on the information icon ⓘ.
+Melodic Pattern Search. You can search by using a pitch-based sequence (e.g., `c e g e`) or a contour-based sequence (e.g., `+3 +2 -3`). See more detail by clicking on the information icon ⓘ.
 
 ![Melodic Pattern Search](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/88a872db-f7d9-4fb0-b527-279ccde1aba5)
 
@@ -75,7 +75,7 @@ For the example search query above:
 
   ![Options](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/cd0a3db1-c87d-423e-a5d0-9f5e40c1cca3)
 
-- Example of a chant a "displayed chant":
+- Example of a chant when select **`Display chant`**:
 
   It shows the metadata at the top (with the exception of the mode, which is computed by the machine as indicated [before](#d-mode-filter)) and it displayed the encoded chant at the bottom.
 

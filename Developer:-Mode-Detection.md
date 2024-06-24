@@ -4,21 +4,8 @@
 ## Description
 We want to recognize the mode of the chant if there is any semitonal information available in the notation. We can detect this by looking at the **_finalis_** and the placement of the _**rhomboidal punctum**_.
 
-## Summary
-| IF | AND | THEN: | comments |
-| -- | -- | -- | -- |
-| **last note** | **rhombus (for every nc with tilt="se")** |  |  |
-| loc = -2 | loc = -1   OR  loc = +3 | mode = 1 |  
-loc = 0 | loc = +1  OR  loc = -2 | mode = 2 |  
-loc = -2 | loc = -2   OR  loc = +2 | mode = 3 |  
-loc = -1 | loc = -1   OR  loc = +3 | mode = 4 |  
-loc = 0 | loc = 0    OR  loc = +4  OR  loc = -3 | mode = 4 | (rare case, earlier chants)
-loc = -2 | loc = +1  OR  loc = -3 | mode = 5 |  
-loc = 0 | loc = -1   OR  loc = +3 | mode = 6 |  
-loc = -2 | loc = 0    OR  loc = +3 | mode = 7 |  
-loc = 0 | loc = +2  OR  loc = -2 | mode = 8 |
-
 > Referecing the ECHOES - Project Report 2023
+
 ## Details
 - 1st mode:
   - The last note(D) is placed two steps below the line (the note on the line is F).
@@ -62,12 +49,19 @@ loc = 0 | loc = +2  OR  loc = -2 | mode = 8 |
 - It is rare, but occasionally in the 6th mode the rhomboidal punctum is used for the pitch A. The rhomboidal punctum signals the lower note of the semitone and, in this case, hints that the B is flat. In other words, the distance between A and B is a semitone. In the 6th mode the repercussio (=most repeated note) is A.
 - Liquescence may be occasionally used to signal the lower note of the semitone (that is, E or B).
 
-it might be good (for the future interface) to provide the mode information accompanied by:
-* **(for aquitanian)** final note's position in staff
-* **(for aquitanian)** frequency of rhombuses in each position of the staff
-* **(for square)** pitch of the most repeated note in the staff OR **(for aquitanian)** position in the staff of the most repeated note
-* **(for square)** range
-So that the user can judge if there are scribal errors (and the mode is different because of them) or if there is something else going on. I will show you the example at our weekly meeting and then edit this comment accordingly.
+## Implementation
+| IF | AND | THEN: | comments |
+| -- | -- | -- | -- |
+| **last note** | **rhombus (for every nc with tilt="se")** |  |  |
+| loc = -2 | loc = -1   OR  loc = +3 | mode = 1 |  
+loc = 0 | loc = +1  OR  loc = -2 | mode = 2 |  
+loc = -2 | loc = -2   OR  loc = +2 | mode = 3 |  
+loc = -1 | loc = -1   OR  loc = +3 | mode = 4 |  
+loc = 0 | loc = 0    OR  loc = +4  OR  loc = -3 | mode = 4 | (rare case, earlier chants)
+loc = -2 | loc = +1  OR  loc = -3 | mode = 5 |  
+loc = 0 | loc = -1   OR  loc = +3 | mode = 6 |  
+loc = -2 | loc = 0    OR  loc = +3 | mode = 7 |  
+loc = 0 | loc = +2  OR  loc = -2 | mode = 8 |
 
 ---
 
@@ -163,3 +157,12 @@ The highest **probability** will be shown with that **mode** in the **table**. W
   - The last note is G
   - The pitch range is D-D
   - The most repeated pitch should be C
+
+# Future work:
+
+It might be good (for the future interface) to provide the mode information accompanied by:
+* **(for aquitanian)** final note's position in staff
+* **(for aquitanian)** frequency of rhombuses in each position of the staff
+* **(for square)** pitch of the most repeated note in the staff OR **(for aquitanian)** position in the staff of the most repeated note
+* **(for square)** range
+So that the user can judge if there are scribal errors (and the mode is different because of them) or if there is something else going on. I will show you the example at our weekly meeting and then edit this comment accordingly.

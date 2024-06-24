@@ -1,5 +1,4 @@
-# Aquitanian Music Script
-## Description
+# Description:
 We want to recognize the mode of the chant if there is any semitonal information available in the notation. We can detect this by looking at the **_finalis_** and the placement of the _**rhomboidal punctum**_.
 
 > Referecing the ECHOES - Project Report 2023
@@ -47,7 +46,7 @@ We want to recognize the mode of the chant if there is any semitonal information
 - It is rare, but occasionally in the 6th mode the rhomboidal punctum is used for the pitch A. The rhomboidal punctum signals the lower note of the semitone and, in this case, hints that the B is flat. In other words, the distance between A and B is a semitone. In the 6th mode the repercussio (=most repeated note) is A.
 - Liquescence may be occasionally used to signal the lower note of the semitone (that is, E or B).
 
-## Implementation
+# Implementation:
 | IF | AND | THEN: | comments |
 | -- | -- | -- | -- |
 | **last note** | **rhombus (for every nc with tilt="se")** |  |  |

@@ -90,3 +90,12 @@ The final probability of the authentic and plagal modes is the average of the pr
 * `Probability of plagal = (plag_ambitus + plag_repercussion) / 2` (max. 100%)
 
 The highest **probability** will be shown with that **mode** in the **table**. While the whole set of four percentages will be shown in the “Mode Description” field of the "Chant Information" panel.
+
+# Future work
+
+It might be good (for the future interface) to provide the mode information accompanied by:
+* **(for aquitanian)** final note's position in staff
+* **(for aquitanian)** frequency of rhombuses in each position of the staff
+* **(for square)** pitch of the most repeated note in the staff OR **(for aquitanian)** position in the staff of the most repeated note
+* **(for square)** range
+So that the user can judge if there are scribal errors (and the mode is different because of them) or if there is something else going on. I will show you the example at our weekly meeting and then edit this comment accordingly.

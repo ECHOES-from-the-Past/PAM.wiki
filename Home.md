@@ -77,7 +77,7 @@ For the example search query above:
   ![Chant Display](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/33f5f842-8bbf-4a83-b45b-a565165dd722)
 
 
-# III. For developers
+# III. For Developers
 
 - General guide to developing the application, abstractions, and terminologies: [Developer Guide](./Developer-Guide.md).
 

@@ -34,7 +34,7 @@ Filter chants by its music script, being **Aquitanian** and/or **Square**
 
 #### d. Mode filter:
 
-Filter chants by their detected mode. The heuristics to compute the mode based on the chants notes are explained on their own pages: see the [mode detection for Aquitanian script](./Mode-Detection-for-Aquitanian-Script) and the [mode detection for Square script]((./Mode-Detection-for-Square-Script) pages. **Mode undetected** chants can also be displayed when `Undetected` is selected.
+Filter chants by their detected mode. The heuristics to compute the mode based on the chants notes are explained on their own pages: see the [mode detection for Aquitanian script](./Mode-Detection-for-Aquitanian-Script) and the [mode detection for Square script](./Mode-Detection-for-Square-Script) pages. **Mode undetected** chants can also be displayed when `Undetected` is selected.
 
 ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356)
 

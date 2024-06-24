@@ -1,4 +1,4 @@
-# Details:
+# Details
 
 - 1st mode
   - The last note is D
@@ -40,15 +40,15 @@
   - The pitch range is D-D
   - The most repeated pitch should be C
 
-# Implementation:
+# Implementation
 
-## Heuristic process for predicting the mode and providing a percentage of certainty:
-We check the following features:
+This section outlines the heuristics behind predicting the mode and providing a percentage of certainty. To obtain the mode and its percentage of certainty, we check the following features:
+
 1. finalis
 2. ambitus (expected rangę based on the finals)
 3. expected repercussio (expected "most repeated note" based on the finalis)
 
-### 1. Finalis:
+### 1. Finalis
 The _finalis_ gives us with two possible modes (authentic and plagal), providing us with two possible "expected repercussio" notes and two possible ambitus (as indicated in the following table). We will evaluate these two features, repercussio and range, independently from one another (see steps 2 and 3, respectively) and combine the results at the end. 
 
 | Finalis | Authentic mode | Plagal mode |
@@ -60,12 +60,12 @@ The _finalis_ gives us with two possible modes (authentic and plagal), providing
 
 The _finalis_ won't contribute to the a percentage of certainty. This percentage will only depend on the independent features of _ambitus_ and _repercussio_, each of them will contribute 50% each to the final percentage as indicated by the heuristic below.
 
-### 2. Ambitus:
+### 2. Ambitus
 Calculate the percentage of the notes in the _ambitus_ for both authentic and plagal versions of the mode. Then divide by two.
 - **Authentic:** `Percentage in authentic range` (Max. 100%)
 - **Plagal:** `Percentage in plagal range` (Max. 100%)
 
-### 3. Repercussio:
+### 3. Repercussio
 Calculate the percentage for the _repercussio_ by using this heuristics for the following cases:
 
 - **Authentic**

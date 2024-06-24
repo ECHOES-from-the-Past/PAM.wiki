@@ -19,30 +19,30 @@ Highlight melismas: Highlight the syllables with at least `xx` notes, this allow
 
 ![Melisma](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/6f535edf-b861-49ca-9b20-287cbf8e4552)
 
-#### b. Ornamental shapes markings:
+#### b. Ornamental shapes markings
 
 The syllables that have ornamental neumes are always shown in a different font color and underline: blue with single solid underline for liquescent, mustard with wavy underline for quilisma, and dark magenta with dashed underline for oriscus. 
 
 
-### 2. Filters:
+### 2. Filters
 
-#### c. Music script filter:
+#### c. Music script filter
 
 Filter chants by its music script, being **Aquitanian** and/or **Square**
 
 ![music_script](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/466f4fb2-22c2-4cbf-9349-7dcc21e05e3a)
 
-#### d. Mode filter:
+#### d. Mode filter
 
 Filter chants by their detected mode. The heuristics to compute the mode based on the chants notes are explained on their own pages: see the [mode detection for Aquitanian script](./Mode-Detection-for-Aquitanian-Script) and the [mode detection for Square script](./Mode-Detection-for-Square-Script) pages. **Mode undetected** chants can also be displayed when `Undetected` is selected.
 
 ![Filter my mode](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a5f529ff-f86d-494a-8e99-aef0183f7356)
 
-#### e. Ornamental shapes filter:
+#### e. Ornamental shapes filter
 
 Filter chants by the presence of the ornamental shapes of liquescent, quilisma, and oriscus when their corresponding checkboxes are selected. For example, if the liquescent checkbox is selected, it will show all chants that contain liquescent (they could also contain the other two ornamental shapes of not, but the chants that are missing liquescent will be filtered out). Also, if the three checkboxes are selected, the results will show the chants that have all three liquescent, quilisma, and oriscus shapes. On the other hand, if no option is selected, all chants will be shown. Regardless of the selected checkbox, the syllables that have ornamental neumes are always shown in a different font color and underline: blue with single solid underline for liquescent, mustard with wavy underline for quilisma, and dark magenta with dashed underline for oriscus.
 
-#### f. Melodic patter search:
+#### f. Melodic patter search
 
 Melodic Pattern Search. You can search by using a pitch-based sequence (e.g., `c e g e`) or a contour-based sequence (e.g., `+3 +3 -3`). See more detail by clicking on the information icon ⓘ.
 

@@ -68,6 +68,6 @@ It might be good (for the future interface) to provide the mode information acco
 
 - [x] **(for aquitanian)** final note's position in staff
 - [ ] **(for aquitanian)** frequency of rhombuses in each position of the staff
-- [x] **(for square)** pitch of the most repeated note in the staff OR **(for aquitanian)** position in the staff of the most repeated note
-- [x] **(for square)** range
+- [x] **(for aquitanian)** position in the staff of the most repeated note
+- [ ] **(for aquitanian)** range?
 So that the user can judge if there are scribal errors (and the mode is different because of them) or if there is something else going on. I will show you the example at our weekly meeting and then edit this comment accordingly.

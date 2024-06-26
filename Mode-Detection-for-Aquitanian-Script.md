@@ -40,7 +40,7 @@ We want to recognize the mode of the chant if there is any semitonal information
 
 - 8th mode
   - The last note (G) is placed on the line.
-  - The rhomboidal punctum can be found exclusively two step above the line (B) or two steps below the line (B)
+  - The rhomboidal punctum can be found exclusively two step above the line (B) or two steps below the line (E)
 
 ## Further things to keep in mind
 

@@ -69,17 +69,27 @@ Calculate the percentage of the notes in the _ambitus_ for both authentic and pl
 Calculate the percentage for the _repercussio_ by using this heuristics for the following cases:
 
 - **Authentic**
+
   i. If the expected repercussio note is the most repeated note: 100%
+
   ii. If the expected repercussio note is the second most repeated note after the finalis:  75%
+
   iii. If the expected repercussio note is the second most repeated note after a note other than the finalis: 50%
+
   iv. If the expected repercussio note is the third most repeated note:  25%
+
   v. If the expected repercussio note is the fourth most repeated note:  12.5%
 
 - **Plagal**
+
   i. If the expected repercussio note is the most repeated note: 100%
+
   ii. If the expected repercussio note is the second most repeated note after the finalis:  75%
+
   iii. If the expected repercussio note is the second most repeated note after a note other than the finalis: 50%
+
   iv. If the expected repercussio note is the third most repeated note:  25%
+
   v. If the expected repercussio note is the fourth most repeated note:  12.5%
 
 ### Final probability of authentic and plagal

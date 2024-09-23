@@ -1,4 +1,48 @@
-# Details
+# FUTURE - Details
+
+Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mode detection, the parameter of "range" is not as important as once considered. Based on his notes, these would be the new things to implement:
+
+- 1st mode
+  - The last note is D
+  - ~~The pitch range is D-D~~ The pitch range can include notes above A
+  - The most repeated pitch should be A
+
+- 2nd mode
+  - The last note is D
+  - ~~The pitch range is A-A~~ The pitch range should exclude notes above A (except in the case of ornamental notes)
+  - ~~The most repeated pitch should be F~~ The most repeated pitch should be F (or, occasionally, G)
+
+- 3rd mode
+  - The last note is E
+  - ~~The pitch range is E-E~~ The pitch range can include notes above B
+  - The most repeated pitch should be C (or, occasionally, B)
+
+- 4th mode
+  - The last note is E
+  - ~~The pitch range is B-B~~ The pitch range should exclude notes above B (except in the case of ornamental notes)
+  - The most repeated pitch should be A
+
+- 5th mode:
+  - The last note is F
+  - ~~The pitch range is F-F~~ The pitch range can include notes above C
+  - The most repeated pitch should be C
+
+- 6th mode:
+  - The last note is F
+  - ~~The pitch range is C-C~~ The pitch range should exclude notes above C (except in the case of ornamental notes)
+  - The most repeated pitch should be A
+
+- 7th mode:
+  - The last note is G
+  - ~~The pitch range is G-G~~ The pitch range can include notes above D
+  - ~~The most repeated pitch should be D~~ The most repeated pitches should be C and D
+
+- 8th mode:
+  - The last note is G
+  - ~~The pitch range is D-D~~ The pitch range should exclude notes above D (except in the case of ornamental notes)
+  - The most repeated pitch should be C
+
+# CURRENT STATE - Details
 
 - 1st mode
   - The last note is D
@@ -40,7 +84,8 @@
   - The pitch range is D-D
   - The most repeated pitch should be C
 
-# Implementation
+
+# CURRENT STATE - Implementation
 
 This section outlines the heuristics behind predicting the mode and providing a percentage of certainty. To obtain the mode and its percentage of certainty, we check the following features:
 

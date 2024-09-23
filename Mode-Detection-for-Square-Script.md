@@ -1,6 +1,6 @@
-# FUTURE - Details
+# FUTURE - Details (More Nuanced View)
 
-Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mode detection, the parameter of "range" is not as important as once considered. Based on his notes, these would be the new things to implement:
+Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mode detection, the parameter of "range" is not as important as once considered. Based on his notes, these would be the new things to implement according to a more modern, nuanced view:
 
 - 1st mode
   - The last note is D

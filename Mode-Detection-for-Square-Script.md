@@ -9,7 +9,7 @@ Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mod
 
 - 2nd mode
   - The last note is D
-  - ~~The pitch range is A-A~~ The pitch range should exclude notes above A (except in the case of ornamental notes)
+  - ~~The pitch range is A-A~~ The pitch range **should exclude** notes above A (except in the case of ornamental notes)
   - ~~The most repeated pitch should be F~~ The most repeated pitch should be F (or, occasionally, G)
 
 - 3rd mode
@@ -19,7 +19,7 @@ Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mod
 
 - 4th mode
   - The last note is E
-  - ~~The pitch range is B-B~~ The pitch range should exclude notes above B (except in the case of ornamental notes)
+  - ~~The pitch range is B-B~~ The pitch range **should exclude** notes above B (except in the case of ornamental notes)
   - The most repeated pitch should be A
 
 - 5th mode:
@@ -29,7 +29,7 @@ Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mod
 
 - 6th mode:
   - The last note is F
-  - ~~The pitch range is C-C~~ The pitch range should exclude notes above C (except in the case of ornamental notes)
+  - ~~The pitch range is C-C~~ The pitch range **should exclude** notes above C (except in the case of ornamental notes)
   - The most repeated pitch should be A
 
 - 7th mode:
@@ -39,7 +39,7 @@ Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mod
 
 - 8th mode:
   - The last note is G
-  - ~~The pitch range is D-D~~ The pitch range should exclude notes above D (except in the case of ornamental notes)
+  - ~~The pitch range is D-D~~ The pitch range **should exclude** notes above D (except in the case of ornamental notes)
   - The most repeated pitch should be C
 
 # CURRENT STATE - Details

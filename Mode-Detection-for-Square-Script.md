@@ -42,6 +42,20 @@ Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mod
   - ~~The pitch range is D-D~~ The pitch range **should exclude** notes above D (except in the case of ornamental notes)
   - The most repeated pitch should be C
 
+## Summary
+
+| Finalis | Notes Above the 5th | Most Repeated Pitch | Results in Mode |
+| ------- | ------------------- | ------------------- | --------------- |
+|  D  | TRUE (A)                     | 5th (A)                          | Mode 1 |
+|  D  | FALSE (A), except ornamental | 3rd (F) and ocassionally 4th (G) | Mode 2 |
+|  E  | TRUE (B)                     | 6th (C) and occasionally 5th (B) | Mode 3 |
+|  E  | FALSE (B), except ornamental | 4th (A)                          | Mode 4 |
+|  F  | TRUE (C)                     | 5th (C)                          | Mode 5 |
+|  F  | FALSE (C), except ornamental | 3rd (A)                          | Mode 6 |
+|  G  | TRUE (D)                     | 5th (D) and 4th (C)              | Mode 7 |
+|  G  | FALSE (D), except ornamental | 4th (C)                          | Mode 8 |
+
+
 # CURRENT STATE - Details
 
 - 1st mode
@@ -83,23 +97,6 @@ Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mod
   - The last note is G
   - The pitch range is D-D
   - The most repeated pitch should be C
-
-## Summary
-
-| Finalis | Notes Above the 5th | Most Repeated Pitch | Results in Mode |
-| --- | ---------------------------- | -------------------------------- | ------ |
-|  D  | TRUE (A)                     | 5th (A)                          | Mode 1 |
-|  D  | FALSE (A), except ornamental | 3rd (F) and ocassionally 4th (G) | Mode 2 |
-| --- | ---------------------------- | -------------------------------- | ------ |
-|  E  | TRUE (B)                     | 6th (C) and occasionally 5th (B) | Mode 3 |
-|  E  | FALSE (B), except ornamental | 4th (A)                          | Mode 4 |
-| --- | ---------------------------- | -------------------------------- | ------ |
-|  F  | TRUE (C)                     | 5th (C)                          | Mode 5 |
-|  F  | FALSE (C), except ornamental | 3rd (A)                          | Mode 6 |
-| --- | ---------------------------- | -------------------------------- | ------ |
-|  G  | TRUE (D)                     | 5th (D) and 4th (C)              | Mode 7 |
-|  G  | FALSE (D), except ornamental | 4th (C)                          | Mode 8 |
-| --- | ---------------------------- | -------------------------------- | ------ |
 
 
 # CURRENT STATE - Implementation

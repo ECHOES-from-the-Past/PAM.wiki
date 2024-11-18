@@ -44,8 +44,8 @@ Based on notes from Manuel Pedro Ferreira about recent scholarship regarding mod
 
 ## Summary
 
-| Finalis | Notes Above the 5th | Most Repeated Pitch | Results in Mode |
-| ------- | ------------------- | ------------------- | --------------- |
+| Finalis | Are Notes Above the 5th Allowed? | Most Repeated Pitch | Results in Mode |
+| ------- | -------------------------------- | ------------------- | --------------- |
 |  D  | TRUE (A)                     | 5th (A)                          | Mode 1 |
 |  D  | FALSE (A), except ornamental | 3rd (F) or ocassionally 4th (G)  | Mode 2 |
 |  E  | TRUE (B)                     | 6th (C) or occasionally 5th (B)  | Mode 3 |

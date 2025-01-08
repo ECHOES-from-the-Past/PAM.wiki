@@ -37,12 +37,12 @@ npm run dev
 - `npm run preview` - Serve the production build with root path `/mei-analyser/`, similar to the GitHub Pages page path
 
 # Dependencies & documentation
-- [Vite](https://vitejs.dev/) for development and build - MIT License
-- [Verovio](https://www.verovio.org/) for MEI rendering - LGPL 3.0 License
-- [Octokit](https://github.com/octokit/core.js) to obtain MEI files' content from `GABCtoMEI` - MIT license
-- [Svelte](https://svelte.dev) for web components design.
-- [TailwindCSS](https://tailwindcss.com) for styling class & [bits-ui](https://bits-ui.com/docs/introduction) for styling components - both under MIT license
-- [node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) to parse XML to JSON on the backend/database
+- [Vite](https://vitejs.dev/) for development and build (MIT)
+- [Verovio](https://www.verovio.org/) for MEI rendering (LGPL 3.0)
+- [Octokit](https://github.com/octokit/core.js) to obtain MEI files' content from `GABCtoMEI` (MIT)
+- [Svelte](https://svelte.dev) for web components design (MIT)
+- [TailwindCSS](https://tailwindcss.com) for styling class & [bits-ui](https://bits-ui.com/docs/introduction) for styling components (MIT)
+- [node-xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) to parse XML to JSON on the backend/database (MIT)
 
 # Abstraction: Class diagram
 - The components extracted from the MEI files are abstracted using OOP principles.

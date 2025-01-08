@@ -1,4 +1,3 @@
-# TOC
 On this page:
 - [`Local development`](#local-development)
 - [`npm` scripts](#npm-scripts)

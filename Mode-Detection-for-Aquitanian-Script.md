@@ -1,10 +1,8 @@
-# Description
 We want to recognize the mode of the chant if there is any semitonal information available in the notation. We can detect this by looking at the **_finalis_** and the placement of the _**rhomboidal punctum**_.
 
 > Referecing the ECHOES - Project Report 2023
 
-## Details
-
+# Details
 - 1st mode:
   - The last note(D) is placed two steps below the line (the note on the line is F).
   - The rhomboidal punctum can be found exclusively one step below the line (E) or three steps above the line (B)
@@ -56,7 +54,7 @@ We want to recognize the mode of the chant if there is any semitonal information
 | `loc = 0` | `loc = +1` or `loc = -2` or loc = -3 | `mode = 2` |  
 | `loc = -2` | `loc = -2` or `loc = +2` or loc = +1 | `mode = 3` |  
 | `loc = -1` | `loc = -1` or `loc = +3` or loc = +2 | `mode = 4` |  
-| `loc = 0` | `loc = 0` or `loc = +4` or `loc = -3` or loc = +3 | `mode = 4` | (rare case, earlier chants)
+| `loc = 0` | `loc = 0` or `loc = +4` or `loc = -3` or loc = +3 | `mode = 4` | rare case occurs in earlier chants |
 | `loc = -2` | `loc = +1` or `loc = -3` or loc = 0 | `mode = 5` |  
 | `loc = 0` | `loc = -1` or `loc = +3` or loc = +2 | `mode = 6` |  
 | `loc = -2` | `loc = 0` or `loc = +3` or loc = -1 | `mode = 7` |  

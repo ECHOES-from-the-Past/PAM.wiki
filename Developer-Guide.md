@@ -4,7 +4,7 @@ On this page:
 - [`npm` scripts](#npm-scripts)
 - [`Dependencies & documentation`](#dependencies--documentation)
 - [`Architecture`](#architecture)
-- [`Abstraction: Class diagram`](#abstraction--class-diagram)
+- [`Abstraction: Class diagram`](#abstraction-class-diagram)
 
 # Local Development
 - Prerequisite knowledge: HTML, JavaScript, git, GitHub

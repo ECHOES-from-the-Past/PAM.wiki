@@ -2,8 +2,8 @@ On this page:
 - [`Local development`](#local-development)
 - [`npm` scripts](#npm-scripts)
 - [`Dependencies & documentation`](#dependencies--documentation)
-- [`Architecture`](#architecture)
 - [`Abstraction: Class diagram`](#abstraction-class-diagram)
+- [`Architecture`](#architecture)
 
 # Local Development
 - Prerequisite knowledge: HTML, JavaScript, git, GitHub

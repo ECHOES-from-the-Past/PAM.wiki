@@ -1,22 +1,25 @@
 > For Francesco
 
-1. Go to `src/database/database.mjs`
-
-2. Go to line 706 and 707
-```js
-const OWNER = 'ECHOES-from-the-Past'
-const REPO = 'GABCtoMEI'
-```
-
-3. Create a repository on GitHub with your .mei files
+1. Create a repository on GitHub with your .mei files
 > Let's call it `meifiles`
 
-4. Clone it to your machine
+2. Clone it to your machine
 ```sh
 git clone https://github.com/notkaramel/meifiles.git
 ```
-Now you are all set up!
 
+3. Go to `src/database/database.mjs`
+
+4. Go to line 706 and 707 and change the `OWNER` to your username, and the `REPO` to your repository 
+```diff
+- const OWNER = 'ECHOES-from-the-Past'
+- const REPO = 'GABCtoMEI'
+
++ const OWNER = 'notkaramel'
++ const REPO = 'meifiles'
+```
+Now you are all set up!
+<hr>
 
 5. Put .mei files to that `meifiles` folder
 
@@ -33,4 +36,4 @@ git push
 
 9. You should be able to see your .mei files on the interface after this
 
-10. If you want to add/remove files from the repository, just do it and repeat step 7-8
+10. If you want to add/remove files from the repository, just do it and repeat step 6-8

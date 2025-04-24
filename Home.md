@@ -1,6 +1,8 @@
 # I. Introduction
 
-`mei-analyser` is a search and cross-comparison tool for MEI-encoded music chants from the Portuguese Early Music (PEM) database. It is a part of the [ECHOES project](https://echoes.fcsh.unl.pt).
+`mei-analyser` is a search and cross-comparison tool for MEI-encoded music chants from the Portuguese Early Music (PEM) database. It is a part of the [ECHOES from The Past project](https://echoes.fcsh.unl.pt).
+
+A guide to the development can be found in [Developer - General Guide](https://github.com/ECHOES-from-the-Past/mei-analyser/wiki/Developer-%E2%80%90-General-Guide). If you wish to use your `.mei` files, you can follow [this guide here](https://github.com/ECHOES-from-the-Past/mei-analyser/wiki/Working-with-your-own-%60.mei%60-files)
 
 # II. Quick Guide: Corpus Search
 
@@ -80,15 +82,3 @@ For the example search query above:
   It shows the metadata at the top (with the exception of the mode, which is computed by the machine as indicated [before](#d-mode-filter)) and it displayed the encoded chant at the bottom.
 
   ![Chant Display](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/33f5f842-8bbf-4a83-b45b-a565165dd722)
-
-
-# III. For Developers
-
-- General guide to developing the application, abstractions, and terminologies: [Developer Guide](./Developer-Guide).
-
-- Feature guides:
-    - [Corpus Search](./Developer:-Corpus-Search)
-    - [Cross Comparison Analysis](./Developer:-Cross-Comparison-Analysis)
-
-- Guide on project strcture and architecture (CSR, SSR, CI/CD builds): [Developer: Architecture](./Developer:-Architecture).
-- Everything about interface design: [Developer: Interface Design](./Developer:-Interface-Design).

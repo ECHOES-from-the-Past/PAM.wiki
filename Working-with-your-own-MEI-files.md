@@ -1,11 +1,12 @@
 > For Francesco
 
-1. Create a repository on GitHub with your .mei files
-> Let's call it `meifiles`
+1. Create a repository on GitHub with your .mei files.
+- Let's call it `meifiles`
+- The repository after creation should have a URL like **`https://github.com/yourUsername/meifiles`**
 
 2. Clone it to your machine
 ```sh
-git clone https://github.com/notkaramel/meifiles.git
+git clone https://github.com/yourUsername/meifiles.git
 ```
 
 3. Go to `src/database/database.mjs`
@@ -15,7 +16,7 @@ git clone https://github.com/notkaramel/meifiles.git
 - const OWNER = 'ECHOES-from-the-Past'
 - const REPO = 'GABCtoMEI'
 
-+ const OWNER = 'notkaramel'
++ const OWNER = 'yourUsername'
 + const REPO = 'meifiles'
 ```
 Now you are all set up!
@@ -32,8 +33,11 @@ git commit -m "Uploading MEI files" # or any other messages you like :)
 git push
 ```
 
-8. Go to `mei-analyser` folder and run `npm run database`
+8. Go to `PAM` folder and run the following command to update your local database
+```sh
+npm run database
+```
 
-9. You should be able to see your .mei files on the interface after this
+9. You should be able to see your `.mei` files on the interface after this
 
 10. If you want to add/remove files from the repository, just do it and repeat step 6-8

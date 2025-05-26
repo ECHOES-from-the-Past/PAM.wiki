@@ -1,4 +1,4 @@
-> For Francesco
+> For Francesco :)
 
 1. Create a repository on GitHub with your .mei files.
 - Let's call it `meifiles`
@@ -40,4 +40,4 @@ npm run database
 
 9. You should be able to see your `.mei` files on the interface after this
 
-10. If you want to add/remove files from the repository, just do it and repeat step 6-8
+10. If you want to add/remove files from the repository, just do it and repeat step 5-8

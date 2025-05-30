@@ -1,9 +1,10 @@
 On this page:
-- [`Local development`](#local-development)
+- [Local development](#local-development)
 - [`npm` scripts](#npm-scripts)
-- [`Dependencies & documentation`](#dependencies--documentation)
-- [`Abstraction: Class diagram`](#abstraction-class-diagram)
-- [`Architecture`](#architecture)
+- [Dependencies & documentation](#dependencies--documentation)
+- [Abstraction: Class diagram of components](#abstraction-class-diagram)
+- [Architecture](#architecture)
+- [Interface Design](#interface-design)
 
 # Local Development
 - Prerequisite knowledge: HTML, JavaScript, git, GitHub
@@ -59,6 +60,23 @@ Starting from version 0.4.0, the new architecture is introduced with a backend p
 On the client side, the application uses [localStorage API](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) to save search options (query, checkboxes, etc.).
 
 ![Architecture of mei-analyser as of version 0.4.0](https://github.com/user-attachments/assets/0291c781-b99f-4a6f-b459-c7f33e1252dc)
+
+
+
+# Interface Design
+The main layout of the web application is as followed:
+
+![Main Layout Drawing](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/a949c0b4-d706-42ca-bc1a-c7d2177f44cf)
+
+## Search Panel
+- The search panel is a `div` element with an identifier `#search-panel` and a CSS class `.panel`
+- The layout of the search panel is divided using grid template. This was intentionally designed for desktop use, mobile interface design will differ in the future.
+
+![Grid Layout Drawing](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/401c4d9f-093e-447c-8f17-d3ea96a20def)
+
+- Search elements of the panel are named and displayed as follow. Note that `.section` is a CSS class that creates a bounding box with rounded corners and shadow, with extra padding to separate a `div` from another.
+![Search Elements Drawing](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/56d4f125-9e8e-4fe4-a39d-d8aeda5c7211)
+
 
 <!--
 Excalidraw Drawing:

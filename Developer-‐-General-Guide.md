@@ -5,6 +5,7 @@ On this page:
 - [Abstraction: Class diagram of components](#abstraction-class-diagram)
 - [Architecture](#architecture)
 - [Interface Design](#interface-design)
+- [Wildcard Regex Implementation](#wildcard-regex-implementation)
 
 # Local Development
 - Prerequisite knowledge: HTML, JavaScript, git, GitHub
@@ -76,6 +77,9 @@ The main layout of the web application is as followed:
 
 - Search elements of the panel are named and displayed as follow. Note that `.section` is a CSS class that creates a bounding box with rounded corners and shadow, with extra padding to separate a `div` from another.
 ![Search Elements Drawing](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/56d4f125-9e8e-4fe4-a39d-d8aeda5c7211)
+
+# Wildcard Regex Implementation
+![Wildcard Regex Workflow](https://github.com/user-attachments/assets/40960be0-3514-4ca2-b0d0-a3734ebeeead)
 
 
 <!--

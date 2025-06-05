@@ -1,5 +1,3 @@
-> For Francesco :)
-
 1. Create a repository on GitHub with your .mei files.
 - Let's call it `meifiles`
 - The repository after creation should have a URL like **`https://github.com/yourUsername/meifiles`**

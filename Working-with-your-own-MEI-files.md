@@ -40,4 +40,4 @@ npm run database
 
 10. If you want to add/remove files from the repository, just do it and repeat step 5-8
 
-*If you want to exclude certain files from being added to the MEI database, add to the list on line 14
+**If you want to exclude certain files from being added to the MEI database, add to the list on line 14**

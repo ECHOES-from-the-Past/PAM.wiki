@@ -47,7 +47,7 @@ Filter chants by the presence of the ornamental shapes of liquescent, quilisma, 
 
 ![Ornamental neumes](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/2ba6af1a-202b-4812-abae-b19536585508)
 
-#### f. Melodic patter search
+#### f. Melodic pattern search
 
 Melodic Pattern Search. You can search by using a pitch-based sequence (e.g., `c e g e`) or a contour-based sequence (e.g., `+3 +2 -3`). See more detail by clicking on the information icon ⓘ.
 
@@ -56,6 +56,14 @@ Melodic Pattern Search. You can search by using a pitch-based sequence (e.g., `c
 To perform a search, click on the `Search` button below the melodic pattern section.
 
 ![Search Button image](https://github.com/ECHOES-from-the-Past/mei-analyser/assets/24505220/0c00fad4-3f2a-47d1-aeec-ecea0e264c94)
+
+#### g. Contour Search
+
+You can search using letters d (down), u (up), and s (same/unison). E.g., u d s would return all results where there's a 3 note pattern the 1st to 2nd note goes up, the second to third note goes down, and the third and fourth note are the same. 
+
+For Old Hispanic notation, q (quilisma) and n (null/non existing) can be used. 
+- n will appear when intm is null (e.g. first nc of a neume because there's no nc to reference for the direction) or not defined
+- q will be any nc with a quilisma child (does not have an intm element to reference)
 
 ## B. Search Results
 

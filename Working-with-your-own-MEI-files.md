@@ -9,10 +9,10 @@ git clone https://github.com/yourUsername/meifiles.git
 
 3. Go to `src/database/database.mjs`
 
-4. Go to line 706 and 707 and change the `OWNER` to your username, and the `REPO` to your repository 
+4. Go to line 9 and 10 and change the `OWNER` to your username, and the `REPO` to your repository 
 ```diff
 - const OWNER = 'ECHOES-from-the-Past'
-- const REPO = 'GABCtoMEI'
+- const REPO = 'PAM-MEI-Database'
 
 + const OWNER = 'yourUsername'
 + const REPO = 'meifiles'
@@ -39,3 +39,5 @@ npm run database
 9. You should be able to see your `.mei` files on the interface after this
 
 10. If you want to add/remove files from the repository, just do it and repeat step 5-8
+
+*If you want to exclude certain files from being added to the MEI database, add to the list on line 14
